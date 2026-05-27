@@ -1,0 +1,136 @@
+<resources>
+    <string name="app_name">HabiX</string>
+    <string name="app_tagline">Build Better Habits, Every Day</string>
+    <string name="splash_loading">Loading...</string>
+    <string name="welcome_title">Welcome to HabiX</string>
+    <string name="welcome_subtitle">Your Personal Wellness Companion</string>
+
+    <!-- Onboarding Screen 1 - Habit Tracker -->
+    <string name="onboarding_1_title">Track Your Daily Habits</string>
+    <string name="onboarding_1_description">Stay consistent with your wellness goals using HabiX. Build healthy routines and track your progress every day.</string>
+
+    <!-- Onboarding Screen 2 - Mood Journal -->
+    <string name="onboarding_2_title">Log Your Moods</string>
+    <string name="onboarding_2_description">Reflect on your emotions and understand your mood trends. Use emojis to express how you feel throughout the day.</string>
+
+    <!-- Onboarding Screen 3 - Hydration -->
+    <string name="onboarding_3_title">Stay Hydrated</string>
+    <string name="onboarding_3_description">Get gentle reminders to drink water throughout your day. Track your hydration and maintain optimal health.</string>
+
+    <!-- Onboarding Navigation -->
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_previous">Previous</string>
+
+    <!-- Login Screen -->
+    <string name="login_welcome">Welcome Back!</string>
+    <string name="login_subtitle">Sign in to continue your wellness journey</string>
+    <string name="login_username">Username</string>
+    <string name="login_password">Password</string>
+    <string name="login_button">Sign In</string>
+    <string name="login_remember_me">Remember Me</string>
+    <string name="login_forgot_password">Forgot Password?</string>
+    <string name="login_no_account">Don\'t have an account?</string>
+    <string name="login_sign_up">Sign Up</string>
+
+    <!-- Login Validation Messages -->
+    <string name="error_username_required">Please enter your username</string>
+    <string name="error_password_required">Please enter your password</string>
+    <string name="error_username_too_short">Username must be at least 3 characters</string>
+    <string name="error_password_too_short">Password must be at least 6 characters</string>
+    <string name="error_invalid_credentials">Invalid username or password</string>
+    <string name="login_success">Login successful!</string>
+    <string name="forgot_password_message">Password reset feature coming soon!</string>
+
+    <!-- Sign Up Screen -->
+    <string name="signup_title">Create Account</string>
+    <string name="signup_subtitle">Join HabiX and start your wellness journey</string>
+    <string name="signup_full_name">Full Name</string>
+    <string name="signup_email">Email Address</string>
+    <string name="signup_confirm_password">Confirm Password</string>
+    <string name="signup_button">Create Account</string>
+    <string name="signup_have_account">Already have an account?</string>
+    <string name="signup_sign_in">Sign In</string>
+    <string name="signup_success">Account created successfully!</string>
+
+    <!-- Sign Up Validation Messages -->
+    <string name="error_full_name_required">Please enter your full name</string>
+    <string name="error_email_required">Please enter your email address</string>
+    <string name="error_email_invalid">Please enter a valid email address</string>
+    <string name="error_confirm_password_required">Please confirm your password</string>
+    <string name="error_passwords_not_match">Passwords do not match</string>
+    <string name="error_username_exists">Username already exists</string>
+    <string name="error_email_exists">Email already registered</string>
+
+    <!-- Forgot Password Screen -->
+    <string name="forgot_password_title">Forgot Password?</string>
+    <string name="forgot_password_subtitle">Enter your email address and we\'ll send you a reset link</string>
+    <string name="forgot_password_email">Email Address</string>
+    <string name="forgot_password_button">Send Reset Link</string>
+    <string name="forgot_password_back">Back to Sign In</string>
+    <string name="forgot_password_success">Reset link sent to your email!</string>
+    <string name="forgot_password_error">Email not found in our records</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting">Good Morning</string>
+    <string name="home_welcome">Welcome back!</string>
+    <string name="home_today_progress">Today\'s Progress</string>
+    <string name="home_habits_completed">Habits Completed</string>
+    <string name="home_mood_today">Today\'s Mood</string>
+    <string name="home_water_intake">Water Intake</string>
+    <string name="home_quick_actions">Quick Actions</string>
+    <string name="home_add_habit">Add Habit</string>
+    <string name="home_log_mood">Log Mood</string>
+    <string name="home_drink_water">Drink Water</string>
+    <string name="home_view_progress">View Progress</string>
+    <string name="home_recent_activities">Recent Activities</string>
+    <string name="home_no_activities">No recent activities</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_habits">Habits</string>
+    <string name="nav_mood">Mood</string>
+    <string name="nav_hydration">Hydration</string>
+    <string name="nav_dashboard">Dashboard</string>
+
+    <!-- Habit Tracker -->
+    <string name="habits_title">My Habits</string>
+    <string name="habits_add_new">Add New Habit</string>
+    <string name="habits_edit">Edit Habit</string>
+    <string name="habits_delete">Delete Habit</string>
+    <string name="habits_complete">Mark as Complete</string>
+    <string name="habits_incomplete">Mark as Incomplete</string>
+    <string name="habits_no_habits">No habits yet</string>
+    <string name="habits_no_habits_desc">Tap the + button to add your first habit</string>
+    <string name="habits_today_progress">Today\'s Progress</string>
+    <string name="habits_weekly_progress">Weekly Progress</string>
+
+    <!-- Habit Dialog -->
+    <string name="habit_dialog_title">Add New Habit</string>
+    <string name="habit_dialog_edit_title">Edit Habit</string>
+    <string name="habit_dialog_name">Habit Name</string>
+    <string name="habit_dialog_description">Description (Optional)</string>
+    <string name="habit_dialog_category">Category</string>
+    <string name="habit_dialog_save">Save</string>
+    <string name="habit_dialog_cancel">Cancel</string>
+
+    <!-- Habit Categories -->
+    <string name="category_health">Health &amp; Fitness</string>
+    <string name="category_work">Work &amp; Productivity</string>
+    <string name="category_personal">Personal Development</string>
+    <string name="category_social">Social &amp; Relationships</string>
+    <string name="category_hobbies">Hobbies &amp; Interests</string>
+    <string name="category_other">Other</string>
+
+    <!-- Habit Validation -->
+    <string name="error_habit_name_required">Please enter a habit name</string>
+    <string name="error_habit_name_too_short">Habit name must be at least 2 characters</string>
+    <string name="error_habit_name_too_long">Habit name is too long</string>
+    <string name="habit_saved">Habit saved successfully!</string>
+    <string name="habit_deleted">Habit deleted successfully!</string>
+    <string name="habit_completed">Great job! Keep it up! 🎉</string>
+    <string name="habit_incomplete">Don\'t worry, tomorrow is a new day! 💪</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

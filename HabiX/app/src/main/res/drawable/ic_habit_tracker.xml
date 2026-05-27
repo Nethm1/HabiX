@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Outer progress ring -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M100,100m-90,0a90,90 0,1 1,180 0a90,90 0,1 1,-180 0" />
+
+    <!-- Inner gradient ring -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M100,100m-75,0a75,75 0,1 1,150 0a75,75 0,1 1,-150 0" />
+
+    <!-- Calendar background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1976D2"
+        android:strokeWidth="2"
+        android:pathData="M60,70 L140,70 L140,135 L60,135 Z" />
+
+    <!-- Calendar top bar -->
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M60,70 L140,70 L140,85 L60,85 Z" />
+
+    <!-- Calendar dots -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M75,95a3,3 0,1 1,0.1,0z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M95,95a3,3 0,1 1,0.1,0z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M115,95a3,3 0,1 1,0.1,0z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M75,115a3,3 0,1 1,0.1,0z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M95,115a3,3 0,1 1,0.1,0z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M115,115a3,3 0,1 1,0.1,0z" />
+
+    <!-- Checkmark symbol -->
+    <path
+        android:strokeColor="#4CAF50"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M80,120 L95,135 L120,105" />
+
+    <!-- Glow effect -->
+    <path
+        android:fillColor="#1E88E5"
+        android:fillAlpha="0.15"
+        android:pathData="M100,100m-90,0a90,90 0,1 1,180 0a90,90 0,1 1,-180 0" />
+
+</vector>

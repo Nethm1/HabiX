@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 🌸 HabiX App Core Palette (Pink–Purple–Blue theme) -->
+    <color name="primary_pink">#FF7EC9</color>         <!-- Soft Pink -->
+    <color name="primary_blue">#7AD7FF</color>         <!-- Sky Blue -->
+    <color name="primary_purple">#B57CFF</color>       <!-- Lavender Purple -->
+
+    <!-- Accent Colors -->
+    <color name="primary_orange">#FFB74D</color>
+    <color name="accent_orange">#FFD180</color>
+
+    <!-- Light Variants -->
+    <color name="light_pink">#FFF3EAFB</color>
+    <color name="light_blue">#FFE6F6FF</color>
+    <color name="light_purple">#FFF0E8FF</color>
+    <color name="light_background">#FFF8F9FA</color>
+
+    <!-- Dark Variants -->
+    <color name="dark_pink">#E75480</color>
+    <color name="dark_blue">#1E88E5</color>
+    <color name="dark_purple">#8E24AA</color>
+
+    <!-- Neutral Shades -->
+    <color name="gray_light">#FFF5F5F5</color>
+    <color name="gray_medium">#FF9E9E9E</color>
+    <color name="gray_dark">#FF424242</color>
+
+    <!-- Transparent Whites for overlays/splash -->
+    <color name="white_alpha_80">#CCFFFFFF</color>
+    <color name="white_alpha_60">#99FFFFFF</color>
+    <color name="white_alpha_30">#4DFFFFFF</color>
+</resources>

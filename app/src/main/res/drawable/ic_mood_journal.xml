@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Outer gradient mood ring -->
+    <path
+        android:fillColor="#BA68C8"
+        android:pathData="M100,100m-85,0a85,85 0,1 1,170 0a85,85 0,1 1,-170 0" />
+
+    <!-- Middle mood ring -->
+    <path
+        android:fillColor="#CE93D8"
+        android:pathData="M100,100m-70,0a70,70 0,1 1,140 0a70,70 0,1 1,-140 0" />
+
+    <!-- Inner soft circle -->
+    <path
+        android:fillColor="#F3E5F5"
+        android:pathData="M100,100m-55,0a55,55 0,1 1,110 0a55,55 0,1 1,-110 0" />
+
+    <!-- Smiley face -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,70 L130,70 L130,130 L70,130 Z" />
+
+    <!-- Head circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,100m-35,0a35,35 0,1 1,70 0a35,35 0,1 1,-70 0" />
+
+    <!-- Left eye -->
+    <path
+        android:fillColor="#7E57C2"
+        android:pathData="M85,90a5,5 0,1 1,0.1,0z" />
+
+    <!-- Right eye -->
+    <path
+        android:fillColor="#7E57C2"
+        android:pathData="M115,90a5,5 0,1 1,0.1,0z" />
+
+    <!-- Smile -->
+    <path
+        android:strokeColor="#AB47BC"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M80,110 Q100,130 120,110" />
+
+    <!-- Glow overlay -->
+    <path
+        android:fillColor="#E1BEE7"
+        android:fillAlpha="0.3"
+        android:pathData="M100,100m-85,0a85,85 0,1 1,170 0a85,85 0,1 1,-170 0" />
+
+    <!-- Small sparkle for positive mood -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M140,65 L142,70 L148,70 L143,74 L145,80 L140,76 L135,80 L137,74 L132,70 L138,70 Z" />
+
+</vector>
